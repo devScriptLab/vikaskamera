@@ -1,141 +1,149 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vikas Kamera, full-stack developer</title>
-<meta name="claude:search" content="A dot-matrix style developer portfolio for Vikas Kamera. Visitors filter projects, open code and live demos, and find skills, education and profile links. It has a monochrome Nothing-inspired look with a red accent.">
-<link href="https://fonts.googleapis.com/css2?family=Doto:ROND,wght@100,800&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--bg:#efefed;--panel:#fff;--ink:#0a0a0a;--muted:#585858;--line:#d5d5d2;--dot:#c4c4c0;--red:#d71921;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#000;--panel:#121212;--ink:#f4f4f4;--muted:#a5a5a5;--line:#2c2c2c;--dot:#2e2e2e}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#000;--panel:#121212;--ink:#f4f4f4;--muted:#a5a5a5;--line:#2c2c2c;--dot:#2e2e2e}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg) radial-gradient(var(--dot) 1.2px,transparent 1.6px) 0 0/18px 18px;color:var(--ink);font:16px/1.6 "Space Grotesk",system-ui,sans-serif}
-main{max-width:920px;margin:auto;padding:32px 20px 48px}
-h1,h2,h3,dt{font-family:Doto,monospace;font-variation-settings:"ROND" 100;font-weight:800;line-height:1.15;margin:0}
-h1{font-size:clamp(2.8rem,10vw,5rem)}
-h2{font-size:2rem;margin:52px 0 16px}
-h3{font-size:1.45rem}
-p{margin:10px 0}
-a{color:var(--ink);font-weight:500;text-underline-offset:4px;text-decoration-color:var(--red)}
-.box{background:var(--panel);border:1px solid var(--line);border-radius:24px;margin:0}
-.hero{display:flex;flex-wrap:wrap;gap:32px;align-items:center;padding:32px}
-.hero>div{flex:1 1 320px}
-#mark{display:grid;grid-template-columns:repeat(11,14px);grid-auto-rows:14px;gap:2px}
-#mark i{border-radius:50%;background:var(--line)}
-#mark i.on{background:var(--ink)}
-#mark i.gold{background:var(--red)}
-.btn{display:inline-block;font:500 .95rem "Space Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--ink);border-radius:99px;padding:8px 18px;margin:8px 8px 0 0;text-decoration:none;cursor:pointer}
-.btn:hover{border-color:var(--red)}
-.btn[aria-pressed=true],.primary{background:var(--ink);color:var(--panel)}
-:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-#list{list-style:none;padding:0;margin-top:20px}
-#list li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:22px 24px;border-top:1px solid var(--line)}
-#list li:first-child{border:0}
-#list p{color:var(--muted);margin:4px 0 0}
-#list nav{display:flex;gap:16px;align-items:start}
-dl{display:grid;grid-template-columns:max-content 1fr;gap:12px 28px;padding:24px}
-dd{margin:0}
-footer{margin-top:40px}
-@media (max-width:560px){#list li,dl{grid-template-columns:1fr}.hero{padding:24px}#mark{grid-template-columns:repeat(11,10px);grid-auto-rows:10px}}
-.role{font-size:1.25rem;font-weight:500;line-height:1.5;margin:16px 0}
-.role span{font-size:1rem;font-weight:400;color:var(--muted)}
-.does{border-top:1px solid var(--line);padding-top:16px}
-.collab{margin-top:52px;padding:32px;text-align:center}
-.collab h2{margin:0}
-.btn,#list li{transition:transform .25s,background-color .25s,border-color .25s}
-.btn:hover{transform:translateY(-3px)}
-.btn:active{transform:scale(.96)}
-#list li:hover{transform:translateX(6px)}
-@media (prefers-reduced-motion:no-preference){
-html{scroll-behavior:smooth}
-#mark i{animation:pop .5s backwards cubic-bezier(.3,1.6,.5,1)}
-#mark i.gold{animation:pop .5s backwards,pulse 2.4s 1.6s infinite}
-.hero>div>*{animation:rise .6s backwards}
-.hero>div>:nth-child(2){animation-delay:.12s}
-.hero>div>:nth-child(n+3){animation-delay:.24s}
-#list li{animation:rise .45s backwards}
-#list li:nth-child(2){animation-delay:.06s}
-#list li:nth-child(3){animation-delay:.12s}
-#list li:nth-child(n+4){animation-delay:.18s}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .6s,transform .6s}
-.reveal.in{opacity:1;transform:none}
-}
-@keyframes pop{from{opacity:0;transform:scale(0)}}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}}
-@keyframes pulse{50%{opacity:.35}}
-</style>
-</head>
-<body>
-<main>
-<header class="box hero">
-<div>
-<h1>Vikas Kamera</h1>
-<p class="role">Full-stack developer<br><span>Hyderabad, Telangana</span></p>
-<p class="does">I build web apps with React and Node.js, and small games with React Native.</p>
-<a class="btn primary" href="#work">See my projects</a>
-<a class="btn" href="https://github.com/vikaskamera" target="_blank" rel="noopener">github.com/vikaskamera</a>
-</div>
-<div id="mark" role="img" aria-label="VK in dots"></div>
-</header>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Vikas Kamera, full-stack developer</title>
+    <meta
+      name="claude:search"
+      content="A dot-matrix style developer portfolio for Vikas Kamera. Visitors filter projects, open code and live demos, and find skills, education and profile links. It has a monochrome Nothing-inspired look with a red accent."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Doto:ROND,wght@100,800&family=Space+Grotesk:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+    <main class="app-container">
+      <header class="card hero-section">
+        <div class="hero-content">
+          <h1 class="hero-title">Vikas Kamera</h1>
+          <p class="hero-role">
+            Full-stack developer<br /><span>Hyderabad, Telangana</span>
+          </p>
+          <p class="hero-description">
+            I build web apps with React and Node.js, and small games with React
+            Native.
+          </p>
+          <a class="button primary-button" href="#work">See my projects</a>
+          <a
+            class="button"
+            href="https://github.com/vikaskamera"
+            target="_blank"
+            rel="noopener"
+            >github.com/vikaskamera</a
+          >
+        </div>
+        <div class="logo" id="logo" role="img" aria-label="VK in dots"></div>
+      </header>
+      <div class="skills-strip" aria-hidden="true">
+        <ul class="skills-track" id="skillsTrack"></ul>
+      </div>
 
-<h2 id="work">Projects</h2>
-<div id="filters"></div>
-<ul class="box" id="list"></ul>
+      <h2 class="section-heading">Skills</h2>
+      <dl class="card details-list">
+        <dt>Front end</dt>
+        <dd>
+          React, React Native, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap
+        </dd>
+        <dt>Back end</dt>
+        <dd>Node.js, Express, FastAPI, REST APIs, authentication</dd>
+        <dt>Languages</dt>
+        <dd>JavaScript, Python, Java</dd>
+        <dt>Databases</dt>
+        <dd>SQL, SQLite, MongoDB</dd>
+        <dt>Tools</dt>
+        <dd>Git, GitHub, Linux</dd>
+      </dl>
 
-<h2>Skills</h2>
-<dl class="box">
-<dt>Front end</dt><dd>React, React Native, JavaScript, HTML, CSS</dd>
-<dt>Back end</dt><dd>Node.js, Express, FastAPI, REST, JWT</dd>
-<dt>Data</dt><dd>SQL, SQLite, MongoDB</dd>
-<dt>Languages</dt><dd>Java, Python</dd>
-</dl>
+      <h2 class="section-heading" id="work">Projects</h2>
+      <ul class="filters-list" id="filtersList"></ul>
+      <ul class="card projects-list" id="projectsList"></ul>
+      <button class="button" id="toggleButton" type="button"></button>
 
-<h2>Education and teaching</h2>
-<dl class="box">
-<dt>2023–2026</dt><dd>B.Tech in CSE, Sreenidhi Institute of Science and Technology. CGPA 8.25</dd>
-<dt>Diploma</dt><dd>CSE, Singareni Collieries Polytechnic College. 8.61</dd>
-<dt>Volunteer</dt><dd>Teaching Assistant, NxtWave CCBP 4.0 Academy</dd>
-</dl>
+      <h2 class="section-heading">Education</h2>
+      <dl class="card details-list">
+        <dt>2023–2026</dt>
+        <dd>
+          B.Tech in Computer Science and Engineering, Sreenidhi Institute of
+          Science and Technology
+        </dd>
+        <dt>2020–2023</dt>
+        <dd>
+          Diploma in Computer Science and Engineering, Singareni Collieries
+          Polytechnic College
+        </dd>
+      </dl>
 
-<footer>
-<h2>Find me</h2>
-<a class="btn" href="https://linkedin.com/in/vikaskamera" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn" href="https://x.com/iamvikaskamera" target="_blank" rel="noopener">X</a>
-<a class="btn" href="https://huggingface.co/vikaskamera" target="_blank" rel="noopener">Hugging Face</a>
-<a class="btn" href="https://github.com/vikaskamera" target="_blank" rel="noopener">GitHub</a>
-<section class="box collab">
-<h2>Let’s collaborate</h2>
-<p>Have a web app, a game or an open-source idea? I’d like to build it with you.</p>
-<a class="btn primary" href="https://linkedin.com/in/vikaskamera" target="_blank" rel="noopener">Message me on LinkedIn</a>
-<a class="btn" href="https://github.com/vikaskamera" target="_blank" rel="noopener">See my code</a>
-</section>
-</footer>
-</main>
-<script>
-const rows=["10001010001","10001010010","10001010100","10001011000","01010010100","01010010010","00100010001"];
-const mark=document.getElementById('mark');
-rows.forEach((r,y)=>[...r].forEach((c,x)=>{const i=document.createElement('i');if(c==='1')i.className=x>5?'gold':'on';mark.append(i)}));
-const P=[
-['SAFE-LAND-AI','AI','Aviation risk assessment with a FastAPI back end, React front end, live telemetry over WebSockets and a Random Forest model.','safe-land-ai'],
-['Team Task Manager','Full stack','React, Express and SQLite app with sign-in, projects, task assignment and a dashboard.','Team-Task-Manager'],
-['Learning path generator','AI','Streamlit app that builds study plans using the Model Context Protocol.','mcp-learning-path','https://skillpilot.streamlit.app/'],
-['COVID-19 India API','Full stack','Node.js, Express and SQLite REST API secured with JWT.','covid-19-indian-portal'],
-['Space Escape Runner','Games','React Native arcade game: dodge asteroids and chase a high score.','Space-Escape-Runner'],
-['Snake','Games','Classic snake in React Native and Expo, with saved high scores.','Snake.IO'],
-['IPL Dashboard','React','Match insights for IPL teams.','ipl-dashboard','https://iplmatchcenter.ccbp.tech'],
-['Match Game','Games','A React test of speed and pattern memory.','Match-Game','https://mthgame.ccbp.tech/'],
-['Jobby App','React','Job search app built with React.','jobby-app']];
-const list=document.getElementById('list'),bar=document.getElementById('filters');
-function show(f){
-list.innerHTML=P.filter(p=>f==='All'||p[1]===f).map(([n,,d,r,live])=>`<li><div><h3>${n}</h3><p>${d}</p></div><nav><a href="https://github.com/vikaskamera/${r}" target="_blank" rel="noopener">Code</a>${live?`<a href="${live}" target="_blank" rel="noopener">Live demo</a>`:''}</nav></li>`).join('');
-[...bar.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===f))}
-['All','Full stack','AI','React','Games'].forEach(f=>{const b=document.createElement('button');b.className='btn';b.textContent=f;b.onclick=()=>show(f);bar.append(b)});
-show('All');
-[...mark.children].forEach((d,i)=>{const t=(i%11+Math.floor(i/11))*55+'ms';d.style.animationDelay=d.className==='gold'?t+',1.6s':t});
-if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}));document.querySelectorAll('h2,dl,.collab').forEach(el=>{if(el.closest('.collab')&&el.tagName==='H2')return;el.classList.add('reveal');io.observe(el)})}
-</script>
-</body>
+      <h2 class="section-heading">Certifications</h2>
+      <details class="card certifications-card">
+        <summary>10 certifications from NxtWave and NPTEL</summary>
+        <dl class="details-list">
+          <dt>Back end</dt>
+          <dd>
+            Node JS (2026), Developer Foundations (2025), Introduction to
+            Databases (2025), Programming Foundations with Python (2024), all
+            NxtWave. Python, NPTEL (2024)
+          </dd>
+          <dt>Front end</dt>
+          <dd>
+            JavaScript Essentials (2025), Responsive Web Design Using Flexbox
+            (2025), Dynamic Web Design (2025), Responsive Web Design (2024),
+            Static Web Design (2024), all NxtWave
+          </dd>
+        </dl>
+      </details>
+
+      <h2 class="section-heading">Volunteer experience</h2>
+      <dl class="card details-list">
+        <dt>NxtWave</dt>
+        <dd>
+          Teaching Assistant, CCBP 4.0 Academy. I mentor junior learners, debug
+          their code and explain solutions step by step.
+        </dd>
+      </dl>
+
+      <footer class="card collaboration-section">
+        <h2 class="section-heading">Let’s collaborate</h2>
+        <p>
+          Have a web app, a game or an open-source idea? I’d like to build it
+          with you.
+        </p>
+        <a class="button primary-button" href="mailto:vikaskamera.in@gmail.com"
+          >Email me</a
+        >
+        <a
+          class="button"
+          href="https://linkedin.com/in/vikaskamera"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+        <a
+          class="button"
+          href="https://github.com/vikaskamera"
+          target="_blank"
+          rel="noopener"
+          >GitHub</a
+        >
+        <p class="social-links">
+          <a href="https://x.com/iamvikaskamera" target="_blank" rel="noopener"
+            >X</a
+          >
+          <a
+            href="https://huggingface.co/vikaskamera"
+            target="_blank"
+            rel="noopener"
+            >Hugging Face</a
+          >
+        </p>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
 </html>
